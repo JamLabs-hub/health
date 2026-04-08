@@ -1,0 +1,27 @@
+<section class="section">
+    <h2>Health Quality Dashboard</h2>
+
+    <div class="card">
+        <h3>Key Indicators (Live Data)</h3>
+        <p><strong>Patient Safety Incidents:</strong> <span id="incidents">Loading...</span></p>
+        <p><strong>Average Waiting Time:</strong> <span id="waiting">Loading...</span></p>
+        <p><strong>Facility Reports Submitted:</strong> <span id="reports">Loading...</span></p>
+    </div>
+
+    <div class="card">
+        <h3>AI Insights</h3>
+        <p id="ai-insight">Analyzing healthcare trends...</p>
+    </div>
+</section>
+
+<script>
+    // Simulated real-time data (replace later with real APIs)
+    function updateDashboard() {
+        document.getElementById("incidents").innerText = Math.floor(Math.random() * 50);
+        document.getElementById("waiting").innerText = (Math.random() * 3).toFixed(1) + " hrs";
+        document.getElementById("reports").innerText = Math.floor(Math.random() * 200);
+    }
+
+    setInterval(updateDashboard, 3000);
+    updateDashboard();
+</script>
